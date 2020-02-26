@@ -44,6 +44,6 @@ The default wrapper of a post list block is `<div class="CLASS_NAME"></div>`.
 
 You can customize wrapper with filter hooks below:
 
-- `kbl_post_list_class_name` to change the class name.
+- `kbl_post_list_class_name` to change the class name(an array of class name). 
 - `kbl_post_list_pre` to change the start tag of the wrapper.
 - `kbl_post_list_after` to change the end tag of the wrapper.
